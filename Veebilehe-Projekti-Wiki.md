@@ -6,6 +6,6 @@ Veebileht tutvustab Kadri Tammiku pereteraabia veebilehte, kus ta räägib endas
 
 # Tööjaotus
 Töö oli jaotatud järgmiselt:
-Rando Roosik - Avaleht, "Minust" vaheleht, kujundus
+Rando Roosik - Avaleht, "Minust" vaheleht, "Blogi" vaheleht, kujundus
 Christine Kaldoja - Kontaktid ja hinnakirja vaheleht, kujundus
-Pauline Rummel - kliendilt info kogumine, "Blogi" vaheleht
+Pauline Rummel - projekti idee
